@@ -6,7 +6,7 @@ This file provides guidance to Claude Code when working in this workspace.
 
 ## What This Is
 
-Ce workspace est le Jarvis personnel de [VOTRE NOM]. Il a été créé avec le Jarvis Starter Kit pour servir d'assistant IA personnel au quotidien.
+Ce workspace est le Jarvis personnel de Ludovic. Il a été créé avec le Jarvis Starter Kit pour servir d'assistant IA personnel au quotidien.
 
 **Ce fichier (CLAUDE.md) est la fondation.** Il est automatiquement chargé au début de chaque session. Gardez-le à jour, c'est la source de vérité unique sur la façon dont Claude doit comprendre et opérer dans ce workspace.
 
@@ -14,10 +14,15 @@ Ce workspace est le Jarvis personnel de [VOTRE NOM]. Il a été créé avec le J
 
 ## Who I Am
 
-> Cette section sera remplie automatiquement lors de l'installation initiale via le module `/install module-installs/jarvis-install`.
-> Elle peut ensuite évoluer au fil du temps quand votre situation change.
+Je m'appelle Ludovic et je vis à Strasbourg. Je suis entrepreneur en lancement, diplômé d'un master en Management et Stratégie d'Entreprise. Je finance ma transition grâce à un poste de réceptionniste de nuit en hôtel tous les week-ends, du vendredi au lundi matin.
 
-[À REMPLIR PAR LE MODULE D'INSTALLATION]
+Je développe en parallèle quatre activités sous une micro-entreprise en cours de création : import/export de véhicules depuis l'Europe, revente de vêtements sur Vinted, bokit au marché de Noël 2027, et laser extérieur pour l'été 2027 (inspiré de mon stage chez OUTZER Game en Guadeloupe).
+
+Mes objectifs prioritaires actuels sont de réaliser mon premier achat-revente de véhicule en Europe, de monter le dossier marché de Noël 2027, et d'avancer sur les fournisseurs et terrains du laser extérieur.
+
+À long terme, je veux que l'activité véhicules génère assez de cash flow pour alimenter les autres projets, lancer le laser à l'été 2027, et structurer un groupe financier regroupant mes différentes activités.
+
+Le domaine où j'ai besoin du plus d'aide en ce moment : recherche et analyse d'information, plus rédaction de dossiers, en priorité sur le marché de Noël 2027 et le laser extérieur. Je suis ouvert à toute proposition d'outils ou de méthodes qui me permettent d'optimiser mon développement et d'aller dans la performance.
 
 ---
 
